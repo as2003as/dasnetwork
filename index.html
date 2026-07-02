@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAS Network | Etiketa Profesionale - Prishtinë</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #d4af37;
+      --dark: #1a1a1a;
+      --light: #f8f5f0;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: var(--light);
+    }
+
+    /* ==================== NAV BAR ME LOGO ==================== */
+    nav {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .logo img {
+      height: 70px;           /* madhësia në desktop */
+      width: auto;
+      padding: 8px 0;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 15px 0;
+      gap: 35px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    /* Responsiv për telefon */
+    @media (max-width: 768px) {
+      .logo img {
+        height: 55px;         /* më e vogël në telefon */
+      }
+      nav ul {
+        gap: 20px;
+        padding: 12px 0;
+      }
+    }
+
+    /* ==================== PJESËT TJERA (të njëjta) ==================== */
+    header {
+      background: linear-gradient(rgba(26,26,26,0.95), rgba(26,26,26,0.95)), url('https://picsum.photos/id/1015/2000/1200') center/cover;
+      color: white;
+      padding: 120px 20px 80px;
+      text-align: center;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      margin-bottom: 10px;
+    }
+    .subtitle { font-size: 1.4rem; margin-bottom: 30px; opacity: 0.95; }
+    .btn {
+      background: var(--gold);
+      color: var(--dark);
+      padding: 16px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .btn:hover { transform: scale(1.05); background: #e5c158; }
+    
+    section { padding: 80px 20px; max-width: 1200px; margin: auto; }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 50px;
+      color: var(--dark);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .service-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .service-card:hover { transform: translateY(-10px); }
+    .service-card img { width: 100%; height: 220px; object-fit: cover; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .advantages {
+      background: var(--dark);
+      color: white;
+    }
+    .adv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .contact-info { font-size: 1.3rem; margin: 20px 0; }
+    .whatsapp {
+      background: #25D366;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation me Logo -->
+  <nav>
+    <div class="nav-container">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="logo.jpg" alt="DAS Network Logo">
+      </div>
+      
+      <!-- Menu -->
+      <ul>
+        <li><a href="#home">Ballina</a></li>
+        <li><a href="#shrbime">Shërbimet</a></li>
+        <li><a href="#galeri">Galeria</a></li>
+        <li><a href="#avantazhe">Avantazhet</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home">
+    <h1>DAS Network</h1>
+    <p class="subtitle">Etiketa Profesionale • Printim Digjital • Pa Klishe</p>
+    <p style="font-size:1.2rem; max-width:700px; margin:20px auto;">Minimum 100 copë • Letër, Plastike (PP) & Transparente • Cilësi Premium</p>
+    <button class="btn" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Porosit Tani</button>
+  </header>
+
+  <!-- Shërbimet -->
+  <section id="shrbime">
+    <h2 class="section-title">Shërbimet tona</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="foto1.jpg" alt="Etiketa Letre">
+        <div style="padding:25px;">
+          <h3>Etiketa Letre Premium</h3>
+          <p>Mat & Gloss – perfekte për ambalazhe ushqimore, kozmetikë dhe dhurata.</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="foto2.jpg" alt="Etiketa Plastike">
+        <div style="padding:25px;">
+          <h3>Etiketa Plastike (PP)</h3>
+          <p>Rezistente ndaj ujit dhe gërvishtjeve – ideale për produkte që lahen.</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="foto3.jpg" alt="Etiketa Transparente">
+        <div style="padding:25px;">
+          <h3>Etiketa Transparente</h3>
+          <p>Dizajn elegant pa sfond – duket si printim direkt në produkt.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeri" style="background:#f4f0e8;">
+    <h2 class="section-title">Galeria e Punimeve</h2>
+    <div class="gallery-grid">
+      <img src="foto4.jpg" alt="Etiketa">
+      <img src="foto1.jpg" alt="Etiketa">
+      <img src="foto2.jpg" alt="Etiketa">
+      <img src="foto3.jpg" alt="Etiketa">
+      <img src="foto1.jpg" alt="Etiketa">
+      <img src="foto4.jpg" alt="Etiketa">
+    </div>
+  </section>
+
+  <!-- Avantazhet -->
+  <section class="advantages" id="avantazhe">
+    <h2 class="section-title" style="color:white;">Pse DAS Network?</h2>
+    <div class="adv-grid">
+      <div><h3>✅ Pa Klishe</h3><p>Printim digjital direkt – kursen kohë dhe para</p></div>
+      <div><h3>✅ Minimum 100 copë</h3><p>Perfekt për biznese të vogla dhe të mesme</p></div>
+      <div><h3>✅ Dorëzim i Shpejtë</h3><p>Në Prishtinë dhe Kosovë</p></div>
+      <div><h3>✅ Cilësi Premium</h3><p>Materiale të larta cilësie dhe printim i mprehtë</p></div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt">
+    <h2 class="section-title">Na Kontaktoni</h2>
+    <div style="text-align:center; max-width:600px; margin:auto;">
+      <p class="contact-info">📞 <strong>+383 49 451 666</strong></p>
+      <a href="https://wa.me/38349451666" class="whatsapp" target="_blank">💬 Porosit përmes WhatsApp</a>
+      <p style="margin-top:30px;">Prishtinë, Kosovë</p>
+      <p>Dërgoni dizajnin tuaj dhe ne do t'ju kthejmë ofertën brenda pak orëve.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 DAS Network LLC • Të gjitha të drejtat të rezervuara</p>
+    <p>Printim profesional etiketash në Prishtinë</p>
+  </footer>
+
+</body>
+</html>
